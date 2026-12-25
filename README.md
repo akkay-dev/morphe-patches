@@ -58,8 +58,8 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 
 **🎯 Supported versions:**
 
-| 2.5.1.5 |
-| :---: |
+| 2.5.1.1 (Play Store) | 2.5.1.5 (Community) |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
