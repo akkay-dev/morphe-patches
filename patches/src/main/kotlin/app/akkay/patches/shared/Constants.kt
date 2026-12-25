@@ -58,4 +58,20 @@ object Constants {
             )
         )
     )
+
+    val COMPATIBILITY_ADGUARD_TV = Compatibility(
+        name = "AdGuard TV",
+        packageName = "com.adguard.android",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x67B279,
+        targets = listOf(
+            AppTarget(
+                version = "4.16.2"
+            ),
+            AppTarget(
+                version = null,
+                isExperimental = true
+            )
+        )
+    )
 }

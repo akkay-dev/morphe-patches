@@ -32,9 +32,9 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.0-dev.1](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;3 patches total
+> **[v1.2.0-dev.1](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
 <details open>
-<summary>📦 AdGuard&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 AdGuard&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
 **Package name:** `com.adguard.android`
@@ -47,6 +47,25 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock Lifetime Premium](#unlock-lifetime-premium) | Unlocks AdGuard Lifetime Premium license status across all features without contacting the license backend. |  |
+| [Disable Update Check](#disable-update-check) | Disables periodic app update checking while keeping filter, DNS, and other background updates intact. |  |
+
+</details>
+
+<details open>
+<summary>📦 AdGuard TV&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `com.adguard.android`
+
+**🎯 Supported versions:**
+
+| 4.16.2 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Lifetime Premium](#unlock-lifetime-premium-1) | Unlocks AdGuard TV Lifetime Premium license status across all features without contacting the license backend. |  |
+| [Disable Update Check](#disable-update-check-1) | Disables periodic app update checking while keeping filter, DNS, and other background updates intact. |  |
 
 </details>
 
