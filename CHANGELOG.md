@@ -1,3 +1,9 @@
+## [1.2.2-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.1...v1.2.2-dev.1) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* set AdGuard TV formFactor to TV and group README by app name ([bddbc6e](https://github.com/akkay-dev/morphe-patches/commit/bddbc6e89d8290f11ebc3df90d29010b8e6e411c))
+
 ## [1.2.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-25)
 
 ### 🐛 Bug Fixes

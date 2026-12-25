@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T20:39:41",
-  "description": "## [1.2.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* **README:** add missing AdGuard TV section ([36a150b](https://github.com/akkay-dev/morphe-patches/commit/36a150bc40998b656a5686b21c9a689d230d7cb7))",
-  "download_url": "https://github.com/akkay-dev/morphe-patches/releases/download/v1.2.1/patches-1.2.1.mpp",
+  "created_at": "2026-12-25T20:45:43",
+  "description": "## [1.2.2-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.1...v1.2.2-dev.1) (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* set AdGuard TV formFactor to TV and group README by app name ([bddbc6e](https://github.com/akkay-dev/morphe-patches/commit/bddbc6e89d8290f11ebc3df90d29010b8e6e411c))",
+  "download_url": "https://github.com/akkay-dev/morphe-patches/releases/download/v1.2.2-dev.1/patches-1.2.2-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.2.1",
+  "version": "1.2.2-dev.1",
   "public_key": "94dbfQcimTPcikNGidc6l8/JXAQE5K9MR881LZTMSG8="
 }
