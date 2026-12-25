@@ -28,6 +28,10 @@ object Constants {
         appIconColor = 0x146478,
         targets = listOf(
             AppTarget(
+                version = "2.5.1.1",
+                minSdk = 32
+            ),
+            AppTarget(
                 version = "2.5.1.5",
                 minSdk = 32
             ),
@@ -46,11 +50,31 @@ object Constants {
         appIconColor = 0x67B279,
         targets = listOf(
             AppTarget(
-                version = "4.17.0"
+                version = "4.17.0",
+                minSdk = 28
             ),
             AppTarget(
                 version = null,
-                isExperimental = true
+                isExperimental = true,
+                minSdk = 28
+            )
+        )
+    )
+
+    val COMPATIBILITY_ADGUARD_TV = Compatibility(
+        name = "AdGuard TV",
+        packageName = "com.adguard.android",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x67B279,
+        targets = listOf(
+            AppTarget(
+                version = "4.16.2",
+                minSdk = 28
+            ),
+            AppTarget(
+                version = null,
+                isExperimental = true,
+                minSdk = 28
             )
         )
     )

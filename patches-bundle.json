@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T18:01:16",
-  "description": "## [1.1.1](https://github.com/akkay-dev/morphe-patches/compare/v1.1.0...v1.1.1) (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* **Battery Guru:** update fingerprints and support v2.5.1.5 ([ecc93b7](https://github.com/akkay-dev/morphe-patches/commit/ecc93b7f24c110bed1fcfaefc66a595807c5b1d1))",
-  "download_url": "https://github.com/akkay-dev/morphe-patches/releases/download/v1.1.1/patches-1.1.1.mpp",
+  "created_at": "2026-12-25T19:51:36",
+  "description": "## [1.2.0-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.1.1...v1.2.0-dev.1) (2026-12-25)\n\n### ✨ New Features\n\n* **Battery Guru:** support both Play Store and Community builds ([50adebf](https://github.com/akkay-dev/morphe-patches/commit/50adebf7476401686afd11af70ec952aa6d4b83a))\n\n### 🐛 Bug Fixes\n\n* **Battery Guru:** support community build with 2 boolean fields ([f1ee9f3](https://github.com/akkay-dev/morphe-patches/commit/f1ee9f3f12fdd526decf9f7e8658feb8b1ce0ab1))",
+  "download_url": "https://github.com/akkay-dev/morphe-patches/releases/download/v1.2.0-dev.1/patches-1.2.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.1.1",
+  "version": "1.2.0-dev.1",
   "public_key": "94dbfQcimTPcikNGidc6l8/JXAQE5K9MR881LZTMSG8="
 }
