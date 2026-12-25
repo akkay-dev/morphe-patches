@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-25T20:30:09",
-  "description": "## [1.2.0](https://github.com/akkay-dev/morphe-patches/compare/v1.1.1...v1.2.0) (2026-12-25)\n\n### ✨ New Features\n\n* **AdGuard:** add Disable Update Check patch and AdGuard TV support ([f62c587](https://github.com/akkay-dev/morphe-patches/commit/f62c5871a33ce5e075e76e0b2d2c8cf422b42971))\n* **Battery Guru:** support both Play Store and Community builds ([50adebf](https://github.com/akkay-dev/morphe-patches/commit/50adebf7476401686afd11af70ec952aa6d4b83a))\n\n### 🐛 Bug Fixes\n\n* **AdGuard:** add minSdk 28 to AdGuard mobile and TV targets ([cbcdd94](https://github.com/akkay-dev/morphe-patches/commit/cbcdd94deaaf54fb1e50893682247ef4ace243e5))\n* **Battery Guru:** support community build with 2 boolean fields ([f1ee9f3](https://github.com/akkay-dev/morphe-patches/commit/f1ee9f3f12fdd526decf9f7e8658feb8b1ce0ab1))",
-  "download_url": "https://github.com/akkay-dev/morphe-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
+  "created_at": "2026-12-25T20:39:02",
+  "description": "## [1.2.1-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-25)\n\n### 🐛 Bug Fixes\n\n* **README:** add missing AdGuard TV section ([36a150b](https://github.com/akkay-dev/morphe-patches/commit/36a150bc40998b656a5686b21c9a689d230d7cb7))",
+  "download_url": "https://github.com/akkay-dev/morphe-patches/releases/download/v1.2.1-dev.1/patches-1.2.1-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.2.0",
+  "version": "1.2.1-dev.1",
   "public_key": "94dbfQcimTPcikNGidc6l8/JXAQE5K9MR881LZTMSG8="
 }
