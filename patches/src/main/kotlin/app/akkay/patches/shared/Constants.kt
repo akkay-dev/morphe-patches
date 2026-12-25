@@ -3,6 +3,7 @@ package app.akkay.patches.shared
 import app.morphe.patcher.patch.ApkFileType
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
+import app.morphe.patcher.patch.FormFactor
 
 object Constants {
     val COMPATIBILITY_ESTRONGS = Compatibility(
@@ -66,6 +67,7 @@ object Constants {
         packageName = "com.adguard.android",
         apkFileType = ApkFileType.APK,
         appIconColor = 0x67B279,
+        formFactor = FormFactor.TV,
         targets = listOf(
             AppTarget(
                 version = "4.16.2",
