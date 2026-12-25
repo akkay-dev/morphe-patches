@@ -1,3 +1,9 @@
+## [1.2.3](https://github.com/akkay-dev/morphe-patches/compare/v1.2.2...v1.2.3) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **ci:** use merge strategy for backmerge to prevent rebase conflicts ([aa52256](https://github.com/akkay-dev/morphe-patches/commit/aa522567bd67038d75e061d2ae56b5d6a6aec026))
+
 ## [1.2.3-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.2...v1.2.3-dev.1) (2026-12-25)
 
 ### 🐛 Bug Fixes
