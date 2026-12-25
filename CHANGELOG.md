@@ -1,4 +1,4 @@
-## [1.2.1-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-25)
+## [1.2.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-25)
 
 ### 🐛 Bug Fixes
 
