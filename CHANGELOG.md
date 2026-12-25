@@ -1,3 +1,15 @@
+## [1.2.0](https://github.com/akkay-dev/morphe-patches/compare/v1.1.1...v1.2.0) (2026-12-25)
+
+### ✨ New Features
+
+* **AdGuard:** add Disable Update Check patch and AdGuard TV support ([f62c587](https://github.com/akkay-dev/morphe-patches/commit/f62c5871a33ce5e075e76e0b2d2c8cf422b42971))
+* **Battery Guru:** support both Play Store and Community builds ([50adebf](https://github.com/akkay-dev/morphe-patches/commit/50adebf7476401686afd11af70ec952aa6d4b83a))
+
+### 🐛 Bug Fixes
+
+* **AdGuard:** add minSdk 28 to AdGuard mobile and TV targets ([cbcdd94](https://github.com/akkay-dev/morphe-patches/commit/cbcdd94deaaf54fb1e50893682247ef4ace243e5))
+* **Battery Guru:** support community build with 2 boolean fields ([f1ee9f3](https://github.com/akkay-dev/morphe-patches/commit/f1ee9f3f12fdd526decf9f7e8658feb8b1ce0ab1))
+
 ## [1.2.0-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.1.1...v1.2.0-dev.1) (2026-12-25)
 
 ### ✨ New Features
