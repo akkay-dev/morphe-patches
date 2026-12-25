@@ -24,11 +24,17 @@ object Constants {
     val COMPATIBILITY_BATTERYGURU = Compatibility(
         name = "Battery Guru",
         packageName = "com.paget96.batteryguru",
-        apkFileType = ApkFileType.APKM,
+        apkFileType = ApkFileType.XAPK,
         appIconColor = 0x146478,
         targets = listOf(
             AppTarget(
-                version = "2.5.1.1"
+                version = "2.5.1.5",
+                minSdk = 32
+            ),
+            AppTarget(
+                version = null,
+                isExperimental = true,
+                minSdk = 32
             )
         )
     )
