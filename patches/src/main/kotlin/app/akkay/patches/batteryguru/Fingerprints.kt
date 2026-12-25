@@ -10,7 +10,10 @@ internal object BillingProviderClassFingerprint : Fingerprint(
         "one_week_subscription"
     ),
     custom = { _, classDef ->
-        classDef.fields.count { it.type == "Z" } >= 3
+        // Community 2.5.1.5 has two boolean state fields (the previous
+        // Play Store build exposed three). Keep the product-id anchors above
+        // so this remains scoped to the entitlement provider.
+        classDef.fields.count { it.type == "Z" } >= 2
     }
 )
 
