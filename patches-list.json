@@ -40,7 +40,7 @@
           "apkFileType": "APK",
           "appIconColor": "#67B279",
           "signatures": null,
-          "formFactor": "MOBILE",
+          "formFactor": "TV",
           "targets": [
             {
               "version": "4.16.2",
@@ -99,7 +99,7 @@
           "apkFileType": "APK",
           "appIconColor": "#67B279",
           "signatures": null,
-          "formFactor": "MOBILE",
+          "formFactor": "TV",
           "targets": [
             {
               "version": "4.16.2",
