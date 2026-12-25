@@ -1,3 +1,9 @@
+## [1.2.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.0...v1.2.1) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **README:** add missing AdGuard TV section ([36a150b](https://github.com/akkay-dev/morphe-patches/commit/36a150bc40998b656a5686b21c9a689d230d7cb7))
+
 ## [1.2.0](https://github.com/akkay-dev/morphe-patches/compare/v1.1.1...v1.2.0) (2026-12-25)
 
 ### ✨ New Features
