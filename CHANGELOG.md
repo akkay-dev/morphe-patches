@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/akkay-dev/morphe-patches/compare/v1.1.0...v1.1.1) (2026-12-25)
+
+### 🐛 Bug Fixes
+
+* **Battery Guru:** update fingerprints and support v2.5.1.5 ([ecc93b7](https://github.com/akkay-dev/morphe-patches/commit/ecc93b7f24c110bed1fcfaefc66a595807c5b1d1))
+
 ## [1.1.1-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.1.0...v1.1.1-dev.1) (2026-12-25)
 
 ### 🐛 Bug Fixes
