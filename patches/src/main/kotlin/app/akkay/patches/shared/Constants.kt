@@ -50,11 +50,13 @@ object Constants {
         appIconColor = 0x67B279,
         targets = listOf(
             AppTarget(
-                version = "4.17.0"
+                version = "4.17.0",
+                minSdk = 28
             ),
             AppTarget(
                 version = null,
-                isExperimental = true
+                isExperimental = true,
+                minSdk = 28
             )
         )
     )
@@ -66,11 +68,13 @@ object Constants {
         appIconColor = 0x67B279,
         targets = listOf(
             AppTarget(
-                version = "4.16.2"
+                version = "4.16.2",
+                minSdk = 28
             ),
             AppTarget(
                 version = null,
-                isExperimental = true
+                isExperimental = true,
+                minSdk = 28
             )
         )
     )
