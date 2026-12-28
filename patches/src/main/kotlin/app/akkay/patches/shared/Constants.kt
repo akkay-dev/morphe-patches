@@ -80,4 +80,22 @@ object Constants {
             )
         )
     )
+
+    val COMPATIBILITY_FILEMANAGER = Compatibility(
+        name = "File Manager Plus",
+        packageName = "com.alphainventor.filemanager",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0xF5A623,
+        targets = listOf(
+            AppTarget(
+                version = "3.8.6",
+                minSdk = 29
+            ),
+            AppTarget(
+                version = null,
+                isExperimental = true,
+                minSdk = 29
+            )
+        )
+    )
 }
