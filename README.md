@@ -145,10 +145,9 @@ Enable **Pre-release** in your Morphe Manager patch source settings for `akkay-d
 
 ## 🛠️ Building locally
 
-1. Authenticate with GitHub Packages (`read:packages` scope) in `~/.gradle/gradle.properties` (`gpr.user` and `gpr.key`).
-2. Run `./gradlew buildAndroid` (JDK 21 recommended).
-3. Locate the compiled `.mpp` bundle in `patches/build/libs/patches-*.mpp`.
-4. Apply the bundle with [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) or Morphe Manager.
+1. Run `./gradlew buildAndroid` (JDK 21+ required; no GitHub token needed).
+2. Locate the compiled `.mpp` bundle in `patches/build/libs/patches-*.mpp`.
+3. Apply the bundle with [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) or Morphe Manager.
 
 See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation) for full setup details.
 
