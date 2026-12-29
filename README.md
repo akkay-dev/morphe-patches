@@ -32,95 +32,15 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.3.0-dev.1](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.3.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;8 patches total
-<details open>
-<summary>📦 File Manager Plus&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
-<br>
+> **[v1.3.0](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.3.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**8 patches** across **5 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-**Package name:** `com.alphainventor.filemanager`
-
-**🎯 Supported versions:**
-
-| 3.8.6 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Disable Telemetry](#disable-telemetry) | Disables Firebase Analytics, Crashlytics, Sessions, Remote Config, usage diagnostics, and identifier tracking permissions. |  |
-| [Unlock Premium](#unlock-premium) | Unlocks lifetime Premium features (dark theme, ad removal), skips Google Play Billing in PaymentActivity and at startup, disables Google UMP consent, and strips AdMob and AdServices manifest components. |  |
-
-</details>
-
-<details open>
-<summary>📦 AdGuard&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
-<br>
-
-**Package name:** `com.adguard.android`
-
-**🎯 Supported versions:**
-
-| 4.17.0 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Disable Update Check](#disable-update-check) | Disables periodic app update checking while keeping filter, DNS, and other background updates intact. |  |
-| [Unlock Lifetime Premium](#unlock-lifetime-premium) | Unlocks AdGuard Lifetime Premium license status across all features without contacting the license backend. |  |
-
-</details>
-
-<details open>
-<summary>📺 AdGuard TV (Android TV)&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
-<br>
-
-**Package name:** `com.adguard.android`
-
-**🎯 Supported versions:**
-
-| 4.16.2 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Disable Update Check](#disable-update-check) | Disables periodic app update checking while keeping filter, DNS, and other background updates intact. |  |
-| [Unlock Lifetime Premium](#unlock-lifetime-premium) | Unlocks AdGuard Lifetime Premium license status across all features without contacting the license backend. |  |
-
-</details>
-
-<details open>
-<summary>📦 Battery Guru&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-**Package name:** `com.paget96.batteryguru`
-
-**🎯 Supported versions:**
-
-| 2.5.1.1 | 2.5.1.5 |
-| :---: | :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Unlock Premium](#unlock-premium) | Unlocks premium subscription features and automatically disables advertisements. |  |
-
-</details>
-
-<details open>
-<summary>📦 ES File Explorer&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-**Package name:** `com.estrongs.android.pop`
-
-**🎯 Supported versions:**
-
-| 4.4.3.9 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Unlock VIP & Remove Ads](#unlock-vip-remove-ads) | Unlocks all VIP features (duplicate file cleaner, multi-window, cloud backup) and suppresses advertisements and purchase prompts. |  |
-
-</details>
-
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**AdGuard**](PATCHES.md#adguard-comadguardandroid) | 2 | `4.17.0` | [`com.adguard.android`](https://play.google.com/store/apps/details?id=com.adguard.android) |
+| 2 | [**AdGuard TV (Android TV)**](PATCHES.md#adguard-tv-android-tv-comadguardandroid) | 2 | `4.16.2` | [`com.adguard.android`](https://play.google.com/store/apps/details?id=com.adguard.android) |
+| 3 | [**Battery Guru**](PATCHES.md#battery-guru-compaget96batteryguru) | 1 | `2.5.1.5`, `2.5.1.1` | [`com.paget96.batteryguru`](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) |
+| 4 | [**ES File Explorer**](PATCHES.md#es-file-explorer-comestrongsandroidpop) | 1 | `4.4.3.9` | [`com.estrongs.android.pop`](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) |
+| 5 | [**File Manager Plus**](PATCHES.md#file-manager-plus-comalphainventorfilemanager) | 2 | `3.8.6` | [`com.alphainventor.filemanager`](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager) |
 <!-- PATCHES_END -->
 
 ## 📬 Issues & bug reports
