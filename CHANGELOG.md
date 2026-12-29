@@ -1,3 +1,9 @@
+## [1.3.0-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.2.3...v1.3.0-dev.1) (2026-12-28)
+
+### ✨ New Features
+
+* **filemanager:** add Unlock Premium and Disable Telemetry patches for File Manager Plus 3.8.6 ([963a2f2](https://github.com/akkay-dev/morphe-patches/commit/963a2f29fe0fb969761e358c41d6ebdd25fcae1c))
+
 ## [1.2.3](https://github.com/akkay-dev/morphe-patches/compare/v1.2.2...v1.2.3) (2026-12-25)
 
 ### 🐛 Bug Fixes

@@ -32,7 +32,25 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.2.3](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.2.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;6 patches total
+> **[v1.3.0-dev.1](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.3.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;8 patches total
+<details open>
+<summary>📦 File Manager Plus&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**Package name:** `com.alphainventor.filemanager`
+
+**🎯 Supported versions:**
+
+| 3.8.6 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable Telemetry](#disable-telemetry) | Disables Firebase Analytics, Crashlytics, Sessions, Remote Config, usage diagnostics, and identifier tracking permissions. |  |
+| [Unlock Premium](#unlock-premium) | Unlocks lifetime Premium features (dark theme, ad removal), skips Google Play Billing in PaymentActivity and at startup, disables Google UMP consent, and strips AdMob and AdServices manifest components. |  |
+
+</details>
+
 <details open>
 <summary>📦 AdGuard&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
@@ -127,10 +145,9 @@ Enable **Pre-release** in your Morphe Manager patch source settings for `akkay-d
 
 ## 🛠️ Building locally
 
-1. Authenticate with GitHub Packages (`read:packages` scope) in `~/.gradle/gradle.properties` (`gpr.user` and `gpr.key`).
-2. Run `./gradlew buildAndroid` (JDK 21 recommended).
-3. Locate the compiled `.mpp` bundle in `patches/build/libs/patches-*.mpp`.
-4. Apply the bundle with [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) or Morphe Manager.
+1. Run `./gradlew buildAndroid` (JDK 21+ required; no GitHub token needed).
+2. Locate the compiled `.mpp` bundle in `patches/build/libs/patches-*.mpp`.
+3. Apply the bundle with [Morphe Desktop](https://github.com/MorpheApp/morphe-desktop) or Morphe Manager.
 
 See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation) for full setup details.
 
