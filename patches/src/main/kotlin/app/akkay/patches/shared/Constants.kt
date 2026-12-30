@@ -98,4 +98,22 @@ object Constants {
             )
         )
     )
+
+    val COMPATIBILITY_SAI = Compatibility(
+        name = "SAI",
+        packageName = "com.mtv.sai",
+        apkFileType = ApkFileType.XAPK,
+        appIconColor = 0x3DDC84,
+        targets = listOf(
+            AppTarget(
+                version = "2.4.3",
+                minSdk = 29
+            ),
+            AppTarget(
+                version = null,
+                isExperimental = true,
+                minSdk = 29
+            )
+        )
+    )
 }
