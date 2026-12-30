@@ -99,6 +99,24 @@ object Constants {
         )
     )
 
+    val COMPATIBILITY_ADGUARD_VPN = Compatibility(
+        name = "AdGuard VPN",
+        packageName = "com.adguard.vpn",
+        apkFileType = ApkFileType.APK,
+        appIconColor = 0x67B279,
+        targets = listOf(
+            AppTarget(
+                version = "2.18.3",
+                minSdk = 28
+            ),
+            AppTarget(
+                version = null,
+                isExperimental = true,
+                minSdk = 28
+            )
+        )
+    )
+
     val COMPATIBILITY_SAI = Compatibility(
         name = "SAI",
         packageName = "com.mtv.sai",
