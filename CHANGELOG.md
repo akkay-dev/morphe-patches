@@ -1,3 +1,9 @@
+## [1.5.0-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.4.0...v1.5.0-dev.1) (2026-12-30)
+
+### ✨ New Features
+
+* add AdGuard VPN patches ([68756ea](https://github.com/akkay-dev/morphe-patches/commit/68756ea9ee6c712dc3656060806ce025d5548294))
+
 ## [1.4.0](https://github.com/akkay-dev/morphe-patches/compare/v1.3.0...v1.4.0) (2026-12-30)
 
 ### ✨ New Features
