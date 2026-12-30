@@ -1,3 +1,9 @@
+## [1.4.0-dev.1](https://github.com/akkay-dev/morphe-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-12-30)
+
+### ✨ New Features
+
+* **sai:** add Remove Ads, Disable Telemetry, Unlock Lifetime Subscription, and Disable License Check patches ([058b84a](https://github.com/akkay-dev/morphe-patches/commit/058b84a15344926ce65466c3cac723a58db0c173))
+
 ## [1.3.0](https://github.com/akkay-dev/morphe-patches/compare/v1.2.3...v1.3.0) (2026-12-29)
 
 ### ✨ New Features
