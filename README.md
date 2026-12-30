@@ -32,7 +32,7 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.3.0](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.3.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**8 patches** across **5 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.4.0-dev.1](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.4.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**12 patches** across **6 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 | 3 | [**Battery Guru**](PATCHES.md#battery-guru-compaget96batteryguru) | 1 | `2.5.1.5`, `2.5.1.1` | [`com.paget96.batteryguru`](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) |
 | 4 | [**ES File Explorer**](PATCHES.md#es-file-explorer-comestrongsandroidpop) | 1 | `4.4.3.9` | [`com.estrongs.android.pop`](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) |
 | 5 | [**File Manager Plus**](PATCHES.md#file-manager-plus-comalphainventorfilemanager) | 2 | `3.8.6` | [`com.alphainventor.filemanager`](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager) |
+| 6 | [**SAI**](PATCHES.md#sai-commtvsai) | 4 | `2.4.3` | [`com.mtv.sai`](https://play.google.com/store/apps/details?id=com.mtv.sai) |
 <!-- PATCHES_END -->
 
 ## 📬 Issues & bug reports

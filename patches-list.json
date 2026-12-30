@@ -1,7 +1,41 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.3.0",
+  "version": "1.4.0-dev.1",
   "patches": [
+    {
+      "name": "Disable License Check",
+      "description": "Disables Google Play Pairip license verification so the patched app runs without Play Store install checks.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mtv.sai",
+          "name": "SAI",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3DDC84",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.4.3",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Disable Telemetry",
       "description": "Disables Firebase Analytics, Crashlytics, Sessions, Remote Config, usage diagnostics, and identifier tracking permissions.",
@@ -19,6 +53,40 @@
           "targets": [
             {
               "version": "3.8.6",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Telemetry",
+      "description": "Disables OneSignal, Firebase Analytics, Firebase Crashlytics, Firebase Sessions, and identifier tracking permissions.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mtv.sai",
+          "name": "SAI",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3DDC84",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.4.3",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 29,
@@ -96,6 +164,40 @@
       "options": []
     },
     {
+      "name": "Remove Ads",
+      "description": "Removes banner, native, and rewarded ads, disables Google Mobile Ads SDK initialization, and suppresses UMP consent prompts.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mtv.sai",
+          "name": "SAI",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3DDC84",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.4.3",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Unlock Lifetime Premium",
       "description": "Unlocks AdGuard Lifetime Premium license status across all features without contacting the license backend.",
       "default": true,
@@ -147,6 +249,40 @@
               "versionCodes": null,
               "isExperimental": true,
               "minSdk": 28,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Lifetime Subscription",
+      "description": "Unlocks SAI Lifetime subscription status across all features and settings without contacting RevenueCat.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.mtv.sai",
+          "name": "SAI",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3DDC84",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.4.3",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 29,
               "description": null
             }
           ]
