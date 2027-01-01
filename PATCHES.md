@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.4.0** (`main`) · **12 patches** across **6 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.5.0-dev.1** (`dev`) · **15 patches** across **7 apps** · back to [README](README.md)
 
 ---
 
@@ -23,6 +23,18 @@
 |---|---|
 | **Disable Update Check** | Disables periodic app update checking while keeping filter, DNS, and other background updates intact. |
 | **Unlock Lifetime Premium** | Unlocks AdGuard Lifetime Premium license status across all features without contacting the license backend. |
+
+---
+
+## AdGuard VPN (com.adguard.vpn)
+
+**Supported versions:** `2.18.3`
+
+| Patch | Details |
+|---|---|
+| **Disable Telemetry** | Short-circuits the AdGuard VPN EventsManager so analytics events, page views, session start, and crash-report-tagged events never leave the device. |
+| **Prevent Premium Revert** | Coerces every AccountStateManager state transition to the Unlimited (PaidCached) state, so backend token refreshes cannot flip the cached state back to Unpaid. |
+| **Unlock Premium** | Forces the AdGuard VPN AccountStateManager to report the Unlimited (PaidCached) state so premium UI and feature gates stop asking for a subscription. |
 
 ---
 

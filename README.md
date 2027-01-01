@@ -32,16 +32,17 @@ Click the button below to add this source directly to **Morphe Manager**, or man
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.4.0](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.4.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**12 patches** across **6 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.5.0-dev.1](https://github.com/akkay-dev/morphe-patches/releases/tag/v1.5.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**15 patches** across **7 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**AdGuard**](PATCHES.md#adguard-comadguardandroid) | 2 | `4.17.0` | [`com.adguard.android`](https://play.google.com/store/apps/details?id=com.adguard.android) |
 | 2 | [**AdGuard TV (Android TV)**](PATCHES.md#adguard-tv-android-tv-comadguardandroid) | 2 | `4.16.2` | [`com.adguard.android`](https://play.google.com/store/apps/details?id=com.adguard.android) |
-| 3 | [**Battery Guru**](PATCHES.md#battery-guru-compaget96batteryguru) | 1 | `2.5.1.5`, `2.5.1.1` | [`com.paget96.batteryguru`](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) |
-| 4 | [**ES File Explorer**](PATCHES.md#es-file-explorer-comestrongsandroidpop) | 1 | `4.4.3.9` | [`com.estrongs.android.pop`](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) |
-| 5 | [**File Manager Plus**](PATCHES.md#file-manager-plus-comalphainventorfilemanager) | 2 | `3.8.6` | [`com.alphainventor.filemanager`](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager) |
-| 6 | [**SAI**](PATCHES.md#sai-commtvsai) | 4 | `2.4.3` | [`com.mtv.sai`](https://play.google.com/store/apps/details?id=com.mtv.sai) |
+| 3 | [**AdGuard VPN**](PATCHES.md#adguard-vpn-comadguardvpn) | 3 | `2.18.3` | [`com.adguard.vpn`](https://play.google.com/store/apps/details?id=com.adguard.vpn) |
+| 4 | [**Battery Guru**](PATCHES.md#battery-guru-compaget96batteryguru) | 1 | `2.5.1.5`, `2.5.1.1` | [`com.paget96.batteryguru`](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) |
+| 5 | [**ES File Explorer**](PATCHES.md#es-file-explorer-comestrongsandroidpop) | 1 | `4.4.3.9` | [`com.estrongs.android.pop`](https://play.google.com/store/apps/details?id=com.estrongs.android.pop) |
+| 6 | [**File Manager Plus**](PATCHES.md#file-manager-plus-comalphainventorfilemanager) | 2 | `3.8.6` | [`com.alphainventor.filemanager`](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager) |
+| 7 | [**SAI**](PATCHES.md#sai-commtvsai) | 4 | `2.4.3` | [`com.mtv.sai`](https://play.google.com/store/apps/details?id=com.mtv.sai) |
 <!-- PATCHES_END -->
 
 ## 📬 Issues & bug reports
